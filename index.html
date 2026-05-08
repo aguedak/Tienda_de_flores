@@ -1,0 +1,370 @@
+                                             <!--Inicio de codigo-->
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincon de las Flores</title>
+
+    <!--Font awesome cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     <!--custom css file link-->
+     <link rel="stylesheet" href="ccs/style.css">
+
+</head>
+<body>
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
+      <!--HEADER SECTION STARTS-->
+      <header>
+
+     <input type="checkbox" name="" id="toggler">
+     <label for="toggler" class="fas fa-bars"></label>
+    
+      <a href="#" class="logo">🌸Flores<span>.</span></a>
+      <nav class="navbar">
+      <a href="#home">Inicio</a>
+      <a href="#products">productos</a>
+      </nav>
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+        <a href="#" class="fas fa-shopping-cart" id="cart-icon"></a>
+        <a href="#" class="fas fa-user"></a>
+      </div>
+      </header>
+    <!--HEADER SECTION ENDS-->
+
+    <!-- CARRITO -->
+<div class="cart" id="cart">
+    <h2>Tu carrito</h2>
+    <div class="cart-items" id="cart-items"></div>
+    <h3>Total: <span id="cart-total">0</span></h3>
+    <button class="btn" onclick="cerrarCarrito()">Cerrar</button>
+</div>
+
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
+    <!--HOME SECTION STARTS-->
+<section class="home" id="home">
+    <div class="content">
+        <h3>Paraíso Floral</h3>
+        <span>El Rincon de las Flores</span>
+        <p>🌸Flores que nacen suaves como susurros, pintadas de color y perfume, llevando en cada pétalo un pequeño secreto de belleza y emoción 🌸</p>
+        <a href="#products" class="btn">compra ya</a>
+    </div>
+</section>
+<!--HOME SECTION ENDS-->
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
+<!--ICONS SECTION STARTS-->
+<section class="icons-container">
+    <div class="icons">
+        <img src="images/icon1.png" alt="">
+        <div class="info">
+            <h3>Entrega de delivery</h3>
+            <span>en todos los pedidos</span>
+
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/icon2.png" alt="">
+        <div class="info">
+            <h3>Devoluciones de 10 días</h3>
+            <span>garantía de devolución de dinero</span>
+
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/icon3.png" alt="">
+        <div class="info">
+            <h3>oferta y regalo</h3>
+            <span>en todos los pedidos</span>
+
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/icon4.png" alt="">
+        <div class="info">
+            <h3>pagos seguros</h3>
+            <span>protegido por paypal</span>
+
+        </div>
+    </div>
+</section>
+<!--ICONS SECTION ENDS-->
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
+<!--Products SECTION STARTS-->
+<section class="products" id="products">
+<h1 class="heading">Productos<span>Exclusivo</span></h1>
+<div class="box-container">
+    <div class="box">
+        <span class="discount">-10%</span>
+        <div class="image">
+            <img src="images/floress1.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="Tulipanes" 
+             data-price="10000" 
+             data-discount="10">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Tulipanes" 
+            data-price="13000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Tulipanes</h3>
+            <div class="price">$9.000 <span>$13.000</span></div>
+        </div>
+    </div>
+
+
+    <div class="box">
+        <span class="discount">-15%</span>
+        <div class="image">
+            <img src="images/floress2.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="Dalia violeta" 
+             data-price="15000" 
+             data-discount="15">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Dalia violeta" 
+            data-price="15000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>    
+            </div>
+        </div>
+        <div class="content">
+            <h3>Dalia violeta</h3>
+            <div class="price">$12.750 <span>$15.000</span></div>
+        </div>
+    </div>
+
+    <div class="box">
+        <span class="discount">-5%</span>
+        <div class="image">
+            <img src="images/floress3.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="Dalia rosa" 
+             data-price="15000" 
+             data-discount="5">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Dalia rosa" 
+            data-price="15000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>     
+            </div>
+        </div>
+        <div class="content">
+            <h3>Dalia rosa</h3>
+            <div class="price">$14.250 <span>$15.000</span></div>
+        </div>
+    </div>
+
+    <div class="box">
+        <span class="discount">-20%</span>
+        <div class="image">
+            <img src="images/floress4.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="Rosas" 
+             data-price="15000" 
+             data-discount="20">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Rosas" 
+            data-price="15000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>     
+            </div>
+        </div>
+        <div class="content">
+            <h3>Rosas</h3>
+            <div class="price">$12.000 <span>$15.000</span></div>
+        </div>
+    </div>
+
+    <div class="box">
+        <span class="discount">-25%</span>
+        <div class="image">
+            <img src="images/floress5.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="Estrella federal" 
+             data-price="18000" 
+             data-discount="25">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Estrella federal" 
+            data-price="18000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>      
+            </div>
+        </div>
+        <div class="content">
+            <h3>Estrella federal</h3>
+            <div class="price">$13.500<span>$18.000</span></div>
+        </div>
+    </div>
+
+    <div class="box">
+        <span class="discount">-30%</span>
+        <div class="image">
+            <img src="images/floress6.png" alt="">
+            <div class="icons"> 
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="cart-btn add-discount" 
+             data-name="flor del loto" 
+             data-price="20000" 
+             data-discount="30">Oferta</a>
+
+           <a href="#" class="cart-btn add-normal" 
+            data-name="Flor del loto" 
+            data-price="20000">Comprar</a>
+           <a href="#home" class="fas fa-share"></a>    
+            </div>
+        </div>
+        <div class="content">
+            <h3>flor de loto</h3>
+            <div class="price">$14.000 <span>$20.000</span></div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!--Products SECTION ENDS-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<script>
+let cart = [];
+
+const cartIcon = document.getElementById("cart-icon");
+const cartBox = document.getElementById("cart");
+const cartItems = document.getElementById("cart-items");
+const cartTotal = document.getElementById("cart-total");
+
+// abrir carrito
+cartIcon.onclick = (e) => {
+    e.preventDefault();
+    cartBox.classList.toggle("active");
+};
+
+function cerrarCarrito(){
+    cartBox.classList.remove("active");
+}
+
+// 🔥 FUNCIÓN ÚNICA PARA AGREGAR
+function addToCart(name, price){
+    price = Number(price); // aseguramos número
+
+    let product = cart.find(item => item.name === name && item.price === price);
+
+    if(product){
+        product.qty++;
+    }else{
+        cart.push({name, price, qty:1});
+    }
+
+    renderCart();
+}
+
+// 👉 BOTÓN CON DESCUENTO
+document.querySelectorAll(".add-discount").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        let name = btn.dataset.name;
+        let price = Number(btn.dataset.price);
+        let discount = Number(btn.dataset.discount);
+
+        let finalPrice = price - (price * discount / 100);
+
+        addToCart(name, finalPrice);
+    });
+});
+
+// 👉 BOTÓN PRECIO NORMAL
+document.querySelectorAll(".add-normal").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        let name = btn.dataset.name;
+        let price = Number(btn.dataset.price);
+
+        addToCart(name, price);
+    });
+});
+
+// 🔥 RENDER DEL CARRITO (CORREGIDO)
+function renderCart(){
+    cartItems.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        total += item.price * item.qty;
+
+        cartItems.innerHTML += `
+        <div class="cart-item">
+            <span>${item.name} - ${formatPrice(item.price)}</span>
+            <div>
+                <button onclick="changeQty(${index}, -1)">-</button>
+                ${item.qty}
+                <button onclick="changeQty(${index}, 1)">+</button>
+                <button onclick="removeItem(${index})">x</button>
+            </div>
+        </div>
+        `;
+    });
+
+    cartTotal.textContent = formatPrice(total);
+}
+
+// cambiar cantidad
+function changeQty(index, change){
+    cart[index].qty += change;
+
+    if(cart[index].qty <= 0){
+        cart.splice(index,1);
+    }
+
+    renderCart();
+}
+
+// eliminar producto
+function removeItem(index){
+    cart.splice(index,1);
+    renderCart();
+}
+
+const cartIcons = document.querySelectorAll("#cart-icon");
+
+cartIcons.forEach(icon => {
+    icon.onclick = (e) => {
+        e.preventDefault();
+        cartBox.classList.toggle("active");
+    };
+});
+
+function formatPrice(price){
+    return "$" + price.toLocaleString("es-AR");
+}
+
+
+</script>
+
+</body>
+</html>
